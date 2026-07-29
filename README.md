@@ -1,0 +1,1 @@
+Country Flag Bot is a Discord bot that challenges users to identify countries from their flags, tracks scores and streaks, and and provides AI-powered hints using OpenAI to make the game more engaging and educational.
